@@ -26,4 +26,6 @@ SYSU-2009B 第7题；GDUT-2014 一.6、二.3、二.6、三.3、四.3。题号解
 
 ## 学习记录
 
-尚无实际学习记录。学习后按[记录模板](../../templates/session.md)新增 `sessions/YYYY-MM-DD-topic.md`，错题使用[错题模板](../../templates/mistake.md)。
+- [2026-12-16　习题 15.3（2）Dijkstra 手算与 PPT 标记](sessions/2026-12-16-dijkstra.md)，含演示与自测，独立作答待收。
+
+后续按[记录模板](../../templates/session.md)新增 `sessions/YYYY-MM-DD-topic.md`，错题使用[错题模板](../../templates/mistake.md)。
