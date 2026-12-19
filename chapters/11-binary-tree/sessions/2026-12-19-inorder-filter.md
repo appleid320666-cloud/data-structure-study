@@ -44,3 +44,7 @@
 ## main 中调用 CreateTree 的声明错误
 
 截图 `BiTree = BiTree CreateTree();` 标红。左边只写了类型没有变量名，右边调用函数又重复写了返回类型。应改为 `BiTree root = CreateTree();`，与后面 `InOrder(root, 0, &count);` 对应。修正后以 C11 严格警告编译运行，输出 g i k q t u，共 6 个。属语法订正，不记为独立完成。
+
+## InOrder 与 main 逐句讲解
+
+学生要求讲解 InOrder 与 main 的代码含义。已用中文语义模板解释：递归左子树、当前结点判断、递归右子树；depth 按值传递并加 1；count 为指针参数，修改 main 的局部变量；三条条件对应深度、字符范围、内部结点。用 g 及其左子树 e、f 演练调用和返回顺序，并列出 g、i、k、q、t、u 的输出顺序。下一步请学生用自己的话复述 InOrder 的执行顺序，不记为独立完成。
