@@ -40,3 +40,7 @@
 ## IDE 中 malloc 一侧标红
 
 学生截图显示 `BiTree p = malloc(sizeof(BiTNode));` 整行标红，提示 malloc 返回 `void *`。这是文件按 C++ 编译时的类型转换错误：`void *` 不能隐式转成 `BiTree`（`BiTNode *`）。Visual Studio 常见报 C2440，g++ 报 invalid conversion from 'void*'。按 .c 以 C 编译即可，C 允许这种隐式转换；或加显式转换 `(BiTree)malloc(sizeof(BiTNode))`，C/C++ 都可用。gcc 已验证原 C 文件无误。
+
+## main 中调用 CreateTree 的声明错误
+
+截图 `BiTree = BiTree CreateTree();` 标红。左边只写了类型没有变量名，右边调用函数又重复写了返回类型。应改为 `BiTree root = CreateTree();`，与后面 `InOrder(root, 0, &count);` 对应。修正后以 C11 严格警告编译运行，输出 g i k q t u，共 6 个。属语法订正，不记为独立完成。
