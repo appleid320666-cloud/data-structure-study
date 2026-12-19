@@ -52,3 +52,7 @@
 ## root 是自定义的变量名
 
 学生问 `root` 是否自己定义的名称。已说明 `BiTree root = CreateTree();` 中 `root` 是 main 的局部指针变量名，可换成 `tree`、`r` 等，只要声明与 `InOrder(root, 0, &count);` 一致；`BiTree` 是类型名，`CreateTree`、`NewNode`、`InOrder` 也是自定义函数名。`InOrder` 的参数 `T` 与 main 的 `root` 是不同作用域的变量，保存的地址可以相同。
+
+## 计数器 count 的疑问
+
+学生表示仍不理解整体，觉得每次循环没有改变 count。需强调代码没有循环而是递归，26 个结点都被访问一次，但只有满足三个条件的 6 个结点执行 `++*count`；main 传 `&count`，递归各层传的是同一个 int 指针，改的是主函数中同一个计数器，`count` 指针自身不变。计数过程在输出 g、i、k、q、t、u 时依次变为 1 到 6。尚未确认理解，不记为掌握。
