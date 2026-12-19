@@ -48,3 +48,7 @@
 ## InOrder 与 main 逐句讲解
 
 学生要求讲解 InOrder 与 main 的代码含义。已用中文语义模板解释：递归左子树、当前结点判断、递归右子树；depth 按值传递并加 1；count 为指针参数，修改 main 的局部变量；三条条件对应深度、字符范围、内部结点。用 g 及其左子树 e、f 演练调用和返回顺序，并列出 g、i、k、q、t、u 的输出顺序。下一步请学生用自己的话复述 InOrder 的执行顺序，不记为独立完成。
+
+## root 是自定义的变量名
+
+学生问 `root` 是否自己定义的名称。已说明 `BiTree root = CreateTree();` 中 `root` 是 main 的局部指针变量名，可换成 `tree`、`r` 等，只要声明与 `InOrder(root, 0, &count);` 一致；`BiTree` 是类型名，`CreateTree`、`NewNode`、`InOrder` 也是自定义函数名。`InOrder` 的参数 `T` 与 main 的 `root` 是不同作用域的变量，保存的地址可以相同。
