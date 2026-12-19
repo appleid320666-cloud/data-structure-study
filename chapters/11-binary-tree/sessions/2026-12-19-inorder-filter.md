@@ -36,3 +36,7 @@
 ## 直接连接版建树
 
 学生希望沿用直接连接写法，完成建树这一整个板块。示范从 T 按层给孩子指针赋值，课堂数据仅用来核验。已核对 26 个结点的两侧指针，修正先前笔记中 o 的右孩子 q 和 z 的左孩子 y 的方向。C11 严格警告编译通过，中序输出为 a 到 z。下一步练习从 T 读出路径，尚未收到本轮作答。
+
+## IDE 中 malloc 一侧标红
+
+学生截图显示 `BiTree p = malloc(sizeof(BiTNode));` 整行标红，提示 malloc 返回 `void *`。这是文件按 C++ 编译时的类型转换错误：`void *` 不能隐式转成 `BiTree`（`BiTNode *`）。Visual Studio 常见报 C2440，g++ 报 invalid conversion from 'void*'。按 .c 以 C 编译即可，C 允许这种隐式转换；或加显式转换 `(BiTree)malloc(sizeof(BiTNode))`，C/C++ 都可用。gcc 已验证原 C 文件无误。
